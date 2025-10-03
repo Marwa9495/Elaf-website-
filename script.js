@@ -1,0 +1,1 @@
+(function(){ const links=document.querySelectorAll('.nav-links a'); links.forEach(a=>{ if(a.href===window.location.href) a.style.opacity='1';});})();
